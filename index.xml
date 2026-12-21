@@ -3,28 +3,15 @@
   <category name="Voice">
     <reapack name="Pro_Voice_Chain.jsfx" type="effect" desc="Pro Voice Chain">
       <metadata>
-        <description><![CDATA[Professional voice-over channel strip for REAPER JSFX.
+        <description><![CDATA[Professional zero-latency voice-over studio channel strip for REAPER JSFX.
 
-Chain: Trim -> Smart Input -> Cleanup -> Expander -> De-esser -> Tape Glue -> 1175 -> LA2 -> MajorTom -> Brown Guard -> VoiceSat Limiter -> Output Safety.
+Chain: Trim -> Smart Input -> Cleanup/Plosive -> Expander -> Smart De-esser -> Tape Glue -> Routable Core (1175 / LA2 Clean-Gray T4B 2x OS / MajorTom +ATTK / Brown Guard XY) -> MAGIC Voice Signature (Velvet / Air Silk + S-Guard / 3D Focus) -> Voice Bus Limiter + 2x Residual-OS VoiceSat (10 models) -> Master Delivery + 4x Catmull-Rom Cubic True Peak Safety.
 
-Includes optional Tape Glue adapted from ZP Master Pro, multiple saturation models, stage meters, input/output meters, and voice-over focused defaults.
-
-REAPER build: hides host sliders in GUI mode using slider_show().]]></description>
+Features an overhauled zero-scroll proportional-zoom studio console UI with an interactive signal-flow bar, dedicated stage Focus editors, and an always-on Master Delivery & Loudness Meter Dock.]]></description>
         <link rel="website">https://github.com/D35P4C1T0/Vocal-Chain-VoiceOver-JSFX</link>
       </metadata>
-      <version name="1.2.0" author="D35P4C1T0" time="2026-06-07T00:00:00Z">
+      <version name="2.0.0" author="D35P4C1T0" time="2026-12-20T19:30:00Z">
         <source>https://github.com/D35P4C1T0/Vocal-Chain-VoiceOver-JSFX/raw/main/Pro_Voice_Chain.jsfx</source>
-      </version>
-    </reapack>
-    <reapack name="Pro_Voice_Chain_ysfx.jsfx" type="effect" desc="Pro Voice Chain ySFX">
-      <metadata>
-        <description><![CDATA[Professional voice-over channel strip for ySFX-compatible hosts.
-
-Same DSP as Pro Voice Chain, but avoids REAPER-only slider_show() calls for ySFX compatibility.]]></description>
-        <link rel="website">https://github.com/D35P4C1T0/Vocal-Chain-VoiceOver-JSFX</link>
-      </metadata>
-      <version name="1.2.0" author="D35P4C1T0" time="2026-06-07T00:00:00Z">
-        <source>https://github.com/D35P4C1T0/Vocal-Chain-VoiceOver-JSFX/raw/main/Pro_Voice_Chain_ysfx.jsfx</source>
       </version>
     </reapack>
   </category>
