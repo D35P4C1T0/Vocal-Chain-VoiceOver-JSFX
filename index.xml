@@ -5,12 +5,12 @@
       <metadata>
         <description><![CDATA[Professional zero-latency voice-over studio channel strip for REAPER JSFX.
 
-Chain: Trim -> Smart Input -> Cleanup/Plosive -> Expander -> Smart De-esser -> Tape Glue -> Routable Core (1175 / LA2 Clean-Gray T4B 2x OS / MajorTom +ATTK / Brown Guard XY) -> MAGIC Voice Signature (Velvet / Air Silk + S-Guard / 3D Focus) -> Voice Bus Limiter + 2x Residual-OS VoiceSat (10 models) -> Master Delivery + 4x Catmull-Rom Cubic True Peak Safety.
+Chain: Trim -> Smart Input -> Cleanup/Plosive -> Expander -> Smart De-esser -> Tape Glue -> Routable Core (1175 Clean/Rev E 2x OS / LA2 Clean-Gray T4B 2x OS + STD/HOT / MajorTom +ATTK / Brown Guard XY, with phase-aligned parallel sends & ATT SYNC) -> MAGIC Voice Signature (Velvet / Air Silk + S-Guard / 3D Focus) -> Voice Bus Limiter + 2x Residual-OS VoiceSat (10 models) -> Master Delivery + 4x Catmull-Rom Cubic True Peak Safety.
 
-Features an overhauled zero-scroll proportional-zoom studio console UI with an interactive signal-flow bar, dedicated stage Focus editors, and an always-on Master Delivery & Loudness Meter Dock.]]></description>
+Features an overhauled zero-scroll proportional-zoom studio console UI with an interactive signal-flow bar (right-click SOLO), cross-instance CPY/PST clipboard, live harmonic imprint meters, dedicated stage Focus editors, and an always-on Master Delivery & Loudness Meter Dock.]]></description>
         <link rel="website">https://github.com/D35P4C1T0/Vocal-Chain-VoiceOver-JSFX</link>
       </metadata>
-      <version name="2.0.0" author="D35P4C1T0" time="2026-12-20T19:30:00Z">
+      <version name="2.1.0" author="D35P4C1T0" time="2026-12-24T18:35:00Z">
         <source>https://github.com/D35P4C1T0/Vocal-Chain-VoiceOver-JSFX/raw/main/Pro_Voice_Chain.jsfx</source>
       </version>
     </reapack>
